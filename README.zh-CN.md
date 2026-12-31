@@ -1,4 +1,4 @@
-# NathanWuWorkflowSkills（Nathan Wu Workflow Skills）
+# NathanWu Workflow Skills
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
@@ -8,7 +8,7 @@
 
 ---
 
-## 为什么做 NathanWuWorkflowSkills？
+## 为什么做 NathanWu Workflow Skills？
 
 大多数 AI 编程工作流都会卡在同样的 5 个坑里：
 1. **规则散文膨胀**：不断往 `AGENTS.md` 堆口头叮嘱，结果上下文越来越重、模型越看越漏。
@@ -17,7 +17,7 @@
 4. **并行写冲突**：多个子代理同时改同一个工作目录，互相覆盖改动。
 5. **长会话漂移**：跑满 30–50 轮后上下文衰减，切新窗口又丢状态。
 
-**NathanWuWorkflowSkills** 用 **13 个核心 `nw-*` Skill** + **3 个前置决策扩展 Skill** + **3 个 0-Token 确定性 Python 脚本**把这些问题收口成标准化工程闭环（完整保留全部原有 Skill 识别名）。
+**NathanWu Workflow Skills** 用 **13 个核心 `nw-*` Skill** + **3 个前置决策扩展 Skill** + **3 个 0-Token 确定性 Python 脚本**把这些问题收口成标准化工程闭环（完整保留全部原有 Skill 识别名）。
 
 ---
 
@@ -66,8 +66,8 @@
 克隆仓库后运行 `install.sh`（**仅安装本仓的 16 个 Skill，绝不触碰或覆盖你已有的其他 Skill**）：
 
 ```bash
-git clone https://github.com/ecmoment/NathanWuWorkflowSkills.git
-cd NathanWuWorkflowSkills
+git clone https://github.com/ecmoment/NathanWu-Workflow-Skills.git
+cd NathanWu-Workflow-Skills
 
 # 一键软链安装全部 16 个 Skill（13 核心 nw-* + 3 决策扩展）到所有客户端：
 ./install.sh --target all

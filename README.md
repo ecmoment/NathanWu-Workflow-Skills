@@ -1,4 +1,4 @@
-# NathanWuWorkflowSkills (Nathan Wu Workflow Skills)
+# NathanWu Workflow Skills
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
@@ -8,7 +8,7 @@
 
 ---
 
-## Why NathanWuWorkflowSkills?
+## Why NathanWu Workflow Skills?
 
 Most AI coding setups break down in the same 5 ways:
 1. **Prose bloat** — adding more instructions to `AGENTS.md` until the model ignores half of them.
@@ -17,7 +17,7 @@ Most AI coding setups break down in the same 5 ways:
 4. **Shared-tree collisions** — parallel agents editing the same directory and clobbering each other's files.
 5. **Context rot** — 40-turn threads drifting off-spec with no structured handoff.
 
-**NathanWuWorkflowSkills** solves these with **13 core `nw-*` engineering skills**, **3 pre-build decision extensions**, and **3 zero-token deterministic Python scripts** (all original skill identifiers preserved).
+**NathanWu Workflow Skills** solves these with **13 core `nw-*` engineering skills**, **3 pre-build decision extensions**, and **3 zero-token deterministic Python scripts** (all original skill identifiers preserved).
 
 ---
 
@@ -66,8 +66,8 @@ Most AI coding setups break down in the same 5 ways:
 Clone the repository and run `install.sh` (installs only the 16 skills from this repo; never touches your other skills):
 
 ```bash
-git clone https://github.com/ecmoment/NathanWuWorkflowSkills.git
-cd NathanWuWorkflowSkills
+git clone https://github.com/ecmoment/NathanWu-Workflow-Skills.git
+cd NathanWu-Workflow-Skills
 
 # Install all 16 skills (13 core nw-* + 3 decision extensions) into all runtimes:
 ./install.sh --target all
