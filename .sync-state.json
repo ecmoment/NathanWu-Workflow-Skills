@@ -1,0 +1,24 @@
+{
+  "upstream_sha256": {
+    "design-principles/SKILL.md": "7065dfbd2ca4e4e1da4cbcff11b175770ce1e83595cd0eaa408a11239817e510",
+    "empirical-research/SKILL.md": "853eec10e4cfb960e9da78706530cd63ac132a146ba38540bad4d5cd3f914239",
+    "nw-batch/SKILL.md": "2bd46d5dbed4ab21330a3e09e1b38564447a5da63aead48b8c392293e1a8aa4e",
+    "nw-handoff/SKILL.md": "47727219be5847103c088355a75dc8497a95d7c89b9f5d3a5544797d18b5149a",
+    "nw-handoff/scripts/thread_runs.py": "9f64fa1c4f2e78289a67cdb68232b5464fedbdcb876298244d02390d5342e6f4",
+    "nw-harden/SKILL.md": "5486f605101ee7a413a270db462dd2480c0f38a29e1af9590e09580a275d086e",
+    "nw-hunt/SKILL.md": "d80a913df737951bb978ad53f16ce5918a447f9b0148fecfec00285e4a966862",
+    "nw-loop/SKILL.md": "e61c26b2091d649d0fe25a1f6cd8a08799a93556285845c0fdb32db3e16848db",
+    "nw-parallel/SKILL.md": "599dc07a55c80caf94ac0752ed5946dc0a841581c392e69a4f84ae48663f478d",
+    "nw-plan/SKILL.md": "7824a5c66e819017a8a0a6582fef05ac1463d1adae5660a23e5b91a98239a36d",
+    "nw-retro/SKILL.md": "3a179c187a9c4922828597a73af6a65a51dc8aafe70d064441aacc4b66f35ad6",
+    "nw-retro/scripts/context_prune_audit.py": "b4736daf96c056e5ebc6251c62a3ddcf25c1b77e5024e024991e8dfa5d0e67ad",
+    "nw-review/SKILL.md": "5b6f5670536f698a8e59cf996b6cc885f6d9431ecb4916c4d0ecabddbd1690b7",
+    "nw-subtask/SKILL.md": "e44e4fc9763b97463ea7be192d9f4db623c9a6c2202d7b898c39e85c6d0b4b34",
+    "nw-sync-md/SKILL.md": "81669268541bf75dc61efb9c297799d52ecc79f50beeb05fea4317ac70c80d3d",
+    "nw-team/SKILL.md": "6364daae5a902727dbebe4729337c70c504b5ed41e13c6425a46f9dbe1f930d1",
+    "nw-team/references/dispatch.md": "0839e5eed00fb1b543066d774e70c41d23bf12bfb3aaec9c81ea2f26cf3de9df",
+    "nw-verify/SKILL.md": "f605c94a115c8ab47efe5b68059304f0be148ef3a2e849eb61b68a8a59cc8fe0",
+    "nw-verify/scripts/check_repeat_fix_harden.py": "c337ba192d7c00033fcf94d7147a346bcc0dc3d2778e2d7d6fd3299f1ea4d52e",
+    "project-goals/SKILL.md": "ef5f17133dea4c005ae5a2cbcef30f97a277635d3f633434089731d12de27c06"
+  }
+}

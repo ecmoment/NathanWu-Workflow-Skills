@@ -1,0 +1,100 @@
+{
+  "schema_version": 2,
+  "package": "nathanwuworkflowskills",
+  "display_name": "Nathan Wu Workflow Skills",
+  "recommended_repo": "NathanWuWorkflowSkills",
+  "recommended_owner": "ecmoment",
+  "recommended_license": "MIT",
+  "version": "1.0.0",
+  "core_nw_skills": [
+    "nw-subtask",
+    "nw-plan",
+    "nw-parallel",
+    "nw-batch",
+    "nw-team",
+    "nw-loop",
+    "nw-verify",
+    "nw-review",
+    "nw-harden",
+    "nw-sync-md",
+    "nw-handoff",
+    "nw-retro",
+    "nw-hunt"
+  ],
+  "inspired_extension_skills": [
+    {
+      "name": "design-principles",
+      "inspired_by": "@poteto (https://x.com/poteto/status/2137630422595231887)",
+      "provenance": "Independent original implementation; no third-party text or code copied"
+    },
+    {
+      "name": "project-goals",
+      "inspired_by": "@poteto (https://x.com/poteto/status/2137630422595231887)",
+      "provenance": "Independent original implementation; no third-party text or code copied"
+    },
+    {
+      "name": "empirical-research",
+      "inspired_by": "@poteto (https://x.com/poteto/status/2137630422595231887)",
+      "provenance": "Independent original implementation; no third-party text or code copied"
+    }
+  ],
+  "public_skills": [
+    "nw-subtask",
+    "nw-plan",
+    "nw-parallel",
+    "nw-batch",
+    "nw-team",
+    "nw-loop",
+    "nw-verify",
+    "nw-review",
+    "nw-harden",
+    "nw-sync-md",
+    "nw-handoff",
+    "nw-retro",
+    "nw-hunt",
+    "design-principles",
+    "project-goals",
+    "empirical-research"
+  ],
+  "auto_export_scripts": [
+    {
+      "upstream_rel": "nw-verify/scripts/check_repeat_fix_harden.py",
+      "public_rel": "skills/nw-verify/scripts/check_repeat_fix_harden.py",
+      "sanitize_replacements": [
+        ["Enforces Nathan's '2nd rework must be hardened' law:", "Enforces the '2nd rework must be hardened' law:"]
+      ],
+      "sanitize_regex_replacements": [
+        ["\"check_[a-z_]+_skills\\.py\"", "\"verify_public.py\""]
+      ]
+    },
+    {
+      "upstream_rel": "nw-handoff/scripts/thread_runs.py",
+      "public_rel": "skills/nw-handoff/scripts/thread_runs.py",
+      "sanitize_replacements": []
+    },
+    {
+      "upstream_rel": "nw-retro/scripts/context_prune_audit.py",
+      "public_rel": "skills/nw-retro/scripts/context_prune_audit.py",
+      "sanitize_replacements": []
+    }
+  ],
+  "tracked_prose_sources": [
+    "nw-subtask/SKILL.md",
+    "nw-plan/SKILL.md",
+    "nw-parallel/SKILL.md",
+    "nw-batch/SKILL.md",
+    "nw-team/SKILL.md",
+    "nw-team/references/dispatch.md",
+    "nw-loop/SKILL.md",
+    "nw-verify/SKILL.md",
+    "nw-review/SKILL.md",
+    "nw-harden/SKILL.md",
+    "nw-sync-md/SKILL.md",
+    "nw-handoff/SKILL.md",
+    "nw-retro/SKILL.md",
+    "nw-hunt/SKILL.md",
+    "design-principles/SKILL.md",
+    "project-goals/SKILL.md",
+    "empirical-research/SKILL.md"
+  ]
+}
